@@ -1,9 +1,9 @@
 <h1 align="center">Hello there 👋 I'm Radim Kopunec</h1>
 
-# 💫 About Me
+# About Me
 I am a Computer Science student at **Brno University of Technology (FIT VUT)**, passionate about coding, with experience primarily in **systems programming** and **low-level concepts**, combined with practical skills in **application development**.
 
-# 💻 Tech Stack
+# Tech Stack
 
 **Languages:**
 
